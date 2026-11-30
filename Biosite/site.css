@@ -1,0 +1,79 @@
+/*
+========================================
+Name: Jacob Richman
+Assignment: bioSite Development
+Date: 11/29/2026
+========================================
+*/
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F5f5f5;
+}
+body {
+    font-family: Georgia, serif;
+    background-color: #FFF8F0;
+    color: #333333;
+    margin: 0;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #4c5c68;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    background-color: #1985a1;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+main {
+    background-color: white;
+    max-width: 1000px;
+    margin: auto;
+    padding: 25px;
+}
+
+.card {
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+img {
+    width: 300px;
+    border-radius: 10px;
+}
+figcaption {
+    font-style: italic;
+}
+
+footer {
+    background-color: #4c5c68;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+h1 {
+    font-size: 36px;
+}
+
+h2 {
+    color: #5D3954;
+}
+
+h3 {
+    color: #D8A7B1;
+}
