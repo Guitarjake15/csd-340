@@ -11,29 +11,22 @@ body {
 }
 body {
     font-family: Georgia, serif;
-    background-color: #FFF8F0;
+    background-color: #FFFFF0;
     color: #333333;
     margin: 0;
     line-height: 1.6;
 }
 
 header {
-    background-color: #4c5c68;
-    color: white;
-    text-align: center;
-    padding: 20px;
+    background: red;
 }
 
 nav {
-    background-color: #1985a1;
-    text-align: center;
-    padding: 15px;
+    background: linear-gradient(to right, #7b2cbf, #9d4edd);
 }
 
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 0 15px;
+nav a:hover {
+    color: #f3d9fa;
 }
 
 main {
