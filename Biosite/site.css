@@ -7,7 +7,7 @@ Date: 11/29/2026
 */
 body {
     font-family: Arial, sans-serif;
-    background-color: #F5f5f5;
+    background-color: Red
 }
 body {
     font-family: Georgia, serif;
@@ -18,11 +18,21 @@ body {
 }
 
 header {
-    background: red;
+    background: linear-gradient(to right, #5a189a, #7b2cbf, #9d4edd);
+    text-align: center;
+    padding: 30px;
 }
-
 nav {
     background: linear-gradient(to right, #7b2cbf, #9d4edd);
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
 }
 
 nav a:hover {
