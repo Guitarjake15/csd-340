@@ -1,0 +1,75 @@
+<!--
+    Jacob Richman
+    12/05/2026
+    Assignment: JavaScript Exercise, Part 1
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Assignment 9.3">
+    <meta name="keywords" content="HTML CSS JavaScript">
+    <meta name="author" content="Jacob Richman">
+
+    <title>CSD 340 Web Development with HTML and CSS</title>
+
+    <script>
+        var word1 = "Savannah";
+        var word2 = "programming";
+        var word3 = "Taylor";
+        var word4 = "success";
+    </script>
+</head>
+
+<body>
+
+    <h1>Assignment 9.3: JavaScript Exercise - Part 1</h1>
+
+    <h2>My Story</h2>
+
+    <p>
+        I currently live near
+        <span id="savannah">__________</span>.
+        I enjoy learning new things and working toward my college degree.
+    </p>
+
+    <p>
+        One of my favorite subjects is
+        <span id="programming">__________</span>.
+        I like building projects and learning how technology works behind the scenes.
+    </p>
+
+    <p>
+        My girlfriend,
+        <span id="taylor">__________</span>,
+        has inspired me to stay focused on my goals. I believe hard work and dedication will lead to
+        <span id="success">__________</span>.
+    </p>
+
+    <p>
+        <button type="button"
+            onclick="document.getElementById('savannah').innerHTML = word1">
+            Reveal Word 1
+        </button>
+
+        <button type="button"
+            onclick="document.getElementById('programming').innerHTML = word2">
+            Reveal Word 2
+        </button>
+
+        <button type="button"
+            onclick="document.getElementById('taylor').innerHTML = word3">
+            Reveal Word 3
+        </button>
+
+        <button type="button"
+            onclick="document.getElementById('success').innerHTML = word4">
+            Reveal Word 4
+        </button>
+    </p>
+
+</body>
+
+</html>
