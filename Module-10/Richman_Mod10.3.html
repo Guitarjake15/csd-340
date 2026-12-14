@@ -1,0 +1,60 @@
+<!--
+Jake Richman
+CSD 340
+Module 10.3 Assignment
+December 2026
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSD 340 Web Development with HTML and CSS</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 40px;
+        }
+
+        img {
+            width: 400px;
+            border: 2px solid black;
+            cursor: pointer;
+        }
+    </style>
+
+    <script>
+        function changeImage() {
+
+            let image = document.getElementById("mainImage");
+
+            if (image.src.includes("dog1")) {
+                image.src = "images/dog2.jpg";
+            } else {
+                image.src = "images/dog1.jpg";
+            }
+        }
+    </script>
+
+</head>
+
+<body>
+
+    <h1>Assignment 10.3: JavaScript - Part 2</h1>
+
+    <p>
+        Click the image to change it.
+    </p>
+
+    <img id="mainImage"
+         src="images/dog1.jpg"
+         alt="Dog Photo"
+         onclick="changeImage()">
+
+</body>
+
+</html>

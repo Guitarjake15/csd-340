@@ -1,14 +1,12 @@
 /*
 ========================================
 Name: Jacob Richman
-Assignment: bioSite Development
-Date: 11/29/2026
+Course: CSD-340
+Assignment: Module 10 bioSite Final Submission
+Date: December 2026
 ========================================
 */
-body {
-    font-family: Arial, sans-serif;
-    background-color: Red
-}
+
 body {
     font-family: Georgia, serif;
     background-color: #FFFFF0;
@@ -19,11 +17,13 @@ body {
 
 header {
     background: linear-gradient(to right, #5a189a, #7b2cbf, #9d4edd);
+    color: white;
     text-align: center;
     padding: 30px;
 }
+
 nav {
-    background: linear-gradient(to right, #7b2cbf, #9d4edd);
+    background-color: #4c5c68;
     text-align: center;
     padding: 15px;
 }
@@ -51,14 +51,22 @@ main {
     border-radius: 10px;
     padding: 20px;
     margin-top: 20px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
 }
 
 img {
     width: 300px;
+    max-width: 100%;
     border-radius: 10px;
 }
+
+figure {
+    text-align: center;
+}
+
 figcaption {
     font-style: italic;
+    margin-top: 10px;
 }
 
 footer {
